@@ -46,7 +46,7 @@ This project aims to solve these problems using data-driven insights.
 ---
 
 ## Dashboard Preview
-![SaaS Churn Dashboard](dashboard_preview.png)
+![SaaS Churn Dashboard](dashboard_preview.jpg)
 
 ---
 
