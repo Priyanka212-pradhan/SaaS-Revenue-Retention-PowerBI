@@ -3,7 +3,7 @@
 ## Project Overview
 This project analyzes customer churn and revenue loss for a B2B SaaS company using SQL Server and Power BI.
 
-I built an end-to-end analytics solution to identify high-risk customers, measure churn rate, and estimate potential revenue recovery. The analysis revealed a **37.8% churn rate** and identified a **$2.7M potential revenue recovery opportunity**.
+I built an end-to-end analytics solution to identify high-risk customers, measure churn rate, and estimate potential revenue recovery. The analysis revealed a **37.8% churn rate** and identified a **$1.3M potential revenue recovery opportunity**.
 
 ---
 
